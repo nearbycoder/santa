@@ -1,6 +1,6 @@
 import { createFileRoute, useNavigate } from '@tanstack/react-router'
 import { useState, useEffect } from 'react'
-import { Plus, X, Sparkles, Users } from 'lucide-react'
+import { Coffee, Plus, X, Sparkles, Users } from 'lucide-react'
 import {
   type Participant,
   generateId,
@@ -214,6 +214,16 @@ function Home() {
           <p className="text-[#5a1a1a]/50 text-xs">
             Share the URL to let others add participants or generate new
             assignments
+          </p>
+          <p className="text-[#5a1a1a]/50 text-xs">
+            <a
+              href="https://buymeacoffee.com/nearbycoder"
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex items-center gap-1 hover:text-[#5a1a1a]"
+            >
+              <Coffee className="w-3.5 h-3.5" aria-hidden="true" /> Buy me a coffee
+            </a>
           </p>
         </div>
       </div>
