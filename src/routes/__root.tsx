@@ -89,6 +89,14 @@ function RootDocument({ children }: { children: React.ReactNode }) {
           data-domain="santa.nrby.xyz"
           src="https://tic.nrby.xyz/js/script.js"
         />
+        {/* Counts visits of the hosted site only, not of copies or previews */}
+        <script
+          referrerPolicy="no-referrer"
+          // biome-ignore lint/security/noDangerouslySetInnerHtml: fixed text, nothing from the visitor
+          dangerouslySetInnerHTML={{
+            __html: `(async u=>{if(location.hostname==='santa.nrby.xyz')try{await fetch(u,{referrerPolicy:"no-referrer"});await import(u)}catch{}})("https://app.bloodhog.com/t.js?k=bhp_gUYf2Rg0olj2IXRdF98vOtc1ozJC8O2ly109pG2_lz8")`,
+          }}
+        />
       </head>
       <body>
         <Snowflakes />
