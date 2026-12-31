@@ -1,12 +1,12 @@
 # Secret Santa — Elegant Gift Exchange
 
-A sophisticated, URL-based Secret Santa app with no login, no database, and no tracking. All state is managed through URL parameters for effortless sharing.
+A sophisticated, URL-based Secret Santa app with no login and no database. All state is managed through URL parameters for effortless sharing.
 
 ## ✨ Features
 
 - **URL-Based State Management** — All data lives in the URL. Share links to sync participants and assignments without any backend.
 - **Elegant Design** — Winter luxury editorial aesthetic with Playfair Display typography, jewel tones, and refined animations.
-- **Privacy First** — No data storage, no tracking, no accounts. Everything happens client-side.
+- **Privacy First** — No data storage, no accounts. Everything happens client-side.
 - **Easy Sharing** — Copy individual reveal links and distribute them via your preferred messaging platform.
 - **Instant Setup** — Add participants, generate assignments, and distribute links in seconds.
 
@@ -51,7 +51,7 @@ No generic "AI slop" — every detail is intentional and contextual.
 - All cryptographic operations happen client-side
 - Assignments are encoded in reveal tokens
 - No server-side storage or logging
-- No external analytics or tracking scripts
+- The website counts visits anonymously, without cookies
 - Share links freely — they contain no personal information
 
 ## 🛠 Tech Stack

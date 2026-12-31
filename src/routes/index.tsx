@@ -209,11 +209,14 @@ function Home() {
         {/* Footer info */}
         <div className="mt-8 sm:mt-12 text-center space-y-3">
           <p className="text-[#5a1a1a]/60 text-sm">
-            ✦ All data is stored in the URL — no servers, no tracking ✦
+            ✦ All data is stored in the URL — no servers ✦
           </p>
           <p className="text-[#5a1a1a]/50 text-xs">
             Share the URL to let others add participants or generate new
             assignments
+          </p>
+          <p className="text-[#5a1a1a]/50 text-xs">
+            This website counts visits anonymously, without cookies.
           </p>
           <p className="text-[#5a1a1a]/50 text-xs">
             <a
